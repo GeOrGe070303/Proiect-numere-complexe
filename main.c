@@ -8,5 +8,7 @@ int main()
     FILE *f = deschide("complexe.txt", "w");
     citire(&c, &n);
     afisare(f, c, n);
+    free(c);
+    fclose(f);
     return 0;
 }
